@@ -285,7 +285,7 @@ void ajouterNote(sql::Connection* con) {
     prep->setDouble(3, noteVal);
     prep->execute();
     delete prep;
-    cout << "Note ajoutee. Moyenne recalculee par le trigger.\n";
+    cout << "Note ajoutee. Moyenne recalculee.\n";
     afficherEtudiants(con);
 }
 
@@ -310,7 +310,7 @@ void modifierNote(sql::Connection* con) {
     prep->setInt(3, idMat);
     prep->execute();
     delete prep;
-    cout << "Note modifiee. Moyenne recalculee par le trigger.\n";
+    cout << "Note modifiee. Moyenne recalculee.\n";
     afficherEtudiants(con);
 }
 
@@ -327,7 +327,7 @@ void supprimerNote(sql::Connection* con) {
     prep->setInt(2, idMat);
     prep->execute();
     delete prep;
-    cout << "Note supprimee. Moyenne recalculee par le trigger.\n";
+    cout << "Note supprimee. Moyenne recalculee.\n";
     afficherEtudiants(con);
 }
 
